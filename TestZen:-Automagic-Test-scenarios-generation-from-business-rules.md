@@ -4,14 +4,18 @@ allSET framework provides a tool - "testZen" which is capable of generating test
 Based on your application you need to come up with business rules that should be configured in Excel spread sheet in CSV format. First row in the file should contain the name of the fields, Second row should contain type of field. Type can be either
 
 a. Enumeration - use enumeration when you want the values to repeated with different permutation and combination
+
 b. Text - user text when you don't want different permutation and combination of the field
+
 c. Result - field which will have result
 
 3rd row should contain the positive values of the field. i.e. when this value is passed for the field, test scenario will result in positive result. Here is an example:
 
-Username, password, is login succesfull?
-Text, Text, Result
-joe williams, secret12, YES
+`Username, password, is login succesfull?`
+
+`Text, Text, Result`
+
+`joe williams, secret12, YES`
 
 ## Running TestZen
 
